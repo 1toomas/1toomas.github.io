@@ -26,12 +26,6 @@
 
   <!-- Google Fonts -->
   <link href="./resources/css" rel="stylesheet">
-  <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
-  <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
-  <!--[if lt IE 9]>
-      <script src="https://oss.maxcdn.com/html5shiv/3.7.3/html5shiv.min.js"></script>
-      <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
-    <![endif]-->
   <link rel="icon" href="./images/favicon.ico" type="image/x-icon">
   <script src="./resources/bootstrapper-ed140d0d2-3fa4dcbba.js" type="text/javascript"></script>
   <script type="text/javascript" src="./resources/webcomponents_es5-ed140d0d2-3fa4dcbba.js"></script>
@@ -181,6 +175,7 @@
                 <h1 class="page-title">Apply for Credit Card</h1>
               </div>
               <div class="col-xl-7 col-lg-8 col-md-8 col-sm-8 col-8">
+                <p class="text-danger mb-0"><strong>Demo only &ndash; do not enter real personal data.</strong></p>
               </div>
             </div>
           </div>
@@ -256,8 +251,8 @@
                               <img src="https://gliafinancial.com/images/question-mark-button.png" alt="Help">
                             </div>
                           </div>
-                          <input id="social-security" name="social-security" type="text"
-                            class="form-control input-md sm_cobrowsing_masked_field">
+                          <input id="social-security" name="social-security" type="password" autocomplete="off"
+                            inputmode="numeric" class="form-control input-md sm_cobrowsing_masked_field">
                         </div>
                       </div>
                       <hr class="col-xl-12 col-lg-12 col-md-12 col-sm-12 col-12">
@@ -342,7 +337,7 @@
                       <div class="col-xl-6 col-lg-6 col-sm-6 col-xs-12 col-12">
                         <div class="form-group" id="income-div">
                           <label class="control-label" id="income-label" for="annual-income">Total Annual Income</label>
-                          <input id="annual-income" name="annual-income" type="numnber" placeholder="$"
+                          <input id="annual-income" name="annual-income" type="text" inputmode="decimal" placeholder="$"
                             class="form-control input-md currency">
                         </div>
                       </div>
